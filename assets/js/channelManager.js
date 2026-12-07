@@ -4,8 +4,8 @@ import { m3uToJson, validateM3UContent } from "./helpers/index.js";
 import { readJson, writeJson } from "./utils/safeStorage.js";
 
 // Channel fetch management
-export const DEFAULT_CHANNELS_ARRAY = ['nbc-news', 'meganoticias', 'ndtv-india'];
-export const EXTRA_DEFAULT_CHANNELS_ARRAY = ['alhadath', 'globovision', 'rtve'];
+export const DEFAULT_CHANNELS_ARRAY = ['nbc-news', 'fox-news-fox-5-washington', 'NDTV-India'];
+export const EXTRA_DEFAULT_CHANNELS_ARRAY = ['meganoticias-History-2-Latin-America-Girovisual', 'globovision', 'rtve-Noticias'];
 
 export let channelsList;
 
