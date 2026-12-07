@@ -25249,6 +25249,10 @@
       "signals": [
         {
           "type": "m3u8",
+          "url": "https://liveprodusphoenixeast.global.ssl.fastly.net/USPhx-HD/Channel-TX-USPhx-AWS-virginia-1/Source-USPhx-16k-1-s6lk2-BP-07-03-0Yn1cQZHOtP_live.m3u8"
+        },
+        {
+          "type": "m3u8",
           "url": "http://206.212.244.63/66/tracks-v1a1/mono.m3u8"
         },
         {
@@ -25261,15 +25265,15 @@
         },
         {
           "type": "iframe",
+          "url": "https://www.kotatv.com/livestream/"
+        },
+        {
+          "type": "iframe",
           "url": "https://play4you.icu/e/8rtvo4g2sq"
         },
         {
           "type": "iframe",
           "url": "http://nosslstreams.ufreetv.com/?stream=http%3A%2F%2F206.212.244.63%2F66%2Findex.m3u8"
-        },
-        {
-          "type": "iframe",
-          "url": "https://www.kotatv.com/livestream/"
         },
         {
           "type": "iframe",
@@ -26034,7 +26038,7 @@
       "signals": [
         {
           "type": "m3u8",
-          "url": "https://stream.livenewsplay.com:9555/hls/foxnewssd/index.m3u8?token=26efebb4ea241e9cc769fa29dbca1789&expires=1781554244&sig=585c48d285f8309824f2b4411ae9f7bb2c288eccf9e2668e47e9b09937731d99"
+          "url": "https://amg00488-foxdigital-livenowbyfox-lgus-y0a81.amagi.tv/ts-us-w2-n2/playlist/amg00488-foxdigital-livenowbyfox-lgus/cb7f3e167b726f8c9aca353384a440aadf04668b5334d63165ff5d9276cb195fd6e9fbc0bc4be94a11e24094385631004262d519ce64669e802ef716776c69108a99b265d992026eeb86092e21a3321855e71e6490650f77eeec18238c29fa2c5644a65a38167aa6953dd00a4ed5dc53d02a39fcf88e3a66644a2cc71f02b8f541a2fae94345c66cbfb10c2bc47914a5db5dccd71ba583d24beb17d169f011958cf095d30e82948562a904b5315c087a309fd22191840ce7dccb24609e272c0b4d50e2f0c2ae4f6adf444058cacca1d00d57f15ee85fe35012f964a84a9625f813c06b94c03e6e2926bd382c0aabd14f696781e8a598f23632c706b1c2bb9f1b78e82ae28828d31b90825278b16cc8b8a5f0b5dcda0288b17b143bc1de699290b3b948d1e757b12ad0cef8943c0d1b2d5442ce6aab9469d43ece3886fa53700c0314f6da62cd888f0a6b2257d0d41794320ba9d78eb4da0c10c374540fbb379708532c841f4448c801b5da306582234aa2303ef0577cc061f4aa23f8a294b45363fb8e8912b13faf860bd4f710a022690a55fda17a1f60487a9fbf33557e298d15aa83b8941d6337e5f9c9f1d740785669653522bfa2b620d5deba66777fec5a25727b03189010a400f2094a1221da11d5b8731aa0022628a6ea7f6a536292c7a692c5b1ee41a674c7c0ed334d6d0183dcbfb89ad6b5eac5aaa6e82bc14d169a0bcd60465a3e/68/1280x720_2886400/index.m3u8"
         },
         {
           "type": "m3u8",
@@ -27678,6 +27682,10 @@
         {
           "type": "iframe",
           "url": "https://geo.dailymotion.com/player.html?video=xio7e2"
+        },
+        {
+          "type": "iframe",
+          "url": "https://cp.mojocp.com/player/1612?p=videojs"
         },
         {
           "type": "iframe",
