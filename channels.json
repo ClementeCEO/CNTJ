@@ -26006,10 +26006,6 @@
           "url": "https://7.innovatestream.pe:19360/mifolklore/mifolklore.m3u8"
         },
         {
-          "type": "iframe",
-          "url": "https://freetv.studio/es/channel/FoxNewsChannel.us"
-        },
-        {
           "type": "m3u8",
           "url": "https://stream-live.lrt.lt/lituanica/master.m3u8"
         },
@@ -30898,6 +30894,10 @@
       "name": "ImagenTV",
       "logo": "https://graph.facebook.com/ImagenTVMex/picture?width=800&height=800",
       "signals": [
+        {
+          "type": "m3u8",
+          "url": "https://igd-it-runtime.otteravision.com/igd/it/it_720.m3u8"
+        },
         {
           "type": "iframe",
           "url": "https://www.youtube.com/embed/nlgf5enFRgE?autoplay=0&controls=2&rel=0&embed_config=%7B%22adsConfig%22%3A%7B%22adTagParameters%22%3A%7B%22iu%22%3A%22%2F35139216%2FYouTube_Intrasitio%2FImagen_TV%22%2C%22cust_params%22%3A%22intereses%3D%26channel%3Den-vivo%22%2C%22ppid%22%3A%22no_define%22%2C%22pp%22%3A%22z%22%7D%7D%7D&enablejsapi=1&origin=https%3A%2F%2Fwww.imagentv.com&widgetid=1&forigin=https%3A%2F%2Fwww.imagentv.com%2Fen-vivo&aoriginsup=1&vf=1"
@@ -43019,6 +43019,10 @@
       "name": "NMás - LAS ESTRELLAS - TNT SERIES",
       "logo": "https://graph.facebook.com/nmas.com.mx/picture?width=800&height=800",
       "signals": [
+        {
+          "type": "m3u8",
+          "url": "https://dca2107.github.io/ctv/hls/ForoTV.m3u8"
+        },
         {
           "type": "m3u8",
           "url": "https://channel08-onlymex.akamaized.net/hls/live/2037034/event01/index.m3u8"
