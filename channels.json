@@ -6293,6 +6293,10 @@
           "url": "https://teleagrotv.com/"
         },
         {
+          "type": "iframe",
+          "url": "https://www.tvenvivo.net/america-tv/"
+        },
+        {
           "type": "m3u8",
           "url": "https://live-bd1.tv360.bitel.com.pe/manifest/america/master_clean_source.m3u8?manifestfilter=video_bitrate:1-3000000&uid=12536436"
         },
@@ -6315,6 +6319,14 @@
         {
           "type": "m3u8",
           "url": "http://148.222.230.144:8000/play/a036/index.m3u8"
+        },
+        {
+          "type": "iframe",
+          "url": "https://tvivu.com/embed/america-television"
+        },
+        {
+          "type": "iframe",
+          "url": "https://tvpe15.com/nacional/america"
         },
         {
           "type": "iframe",
@@ -6354,7 +6366,7 @@
         },
         {
           "type": "iframe",
-          "url": "https://ecuatvhd.github.io/ecuatv/clarp.html?url="
+          "url": "https://ecuatvhd.github.io/ecuatv/clarp.html?url=http://38.199.5.160:8000/play/a05f/index.m3u8"
         },
         {
           "type": "iframe",
@@ -6374,14 +6386,6 @@
         },
         {
           "type": "iframe",
-          "url": "https://tvivu.com/embed/america-television"
-        },
-        {
-          "type": "iframe",
-          "url": "https://tvpe15.com/nacional/america"
-        },
-        {
-          "type": "iframe",
           "url": "https://tvgo.americatv.com.pe/"
         },
         {
@@ -6391,10 +6395,6 @@
         {
           "type": "iframe",
           "url": "https://betzta.com/canales.php?stream=america"
-        },
-        {
-          "type": "iframe",
-          "url": "https://www.tvenvivo.net/america-tv/"
         },
         {
           "type": "iframe",
