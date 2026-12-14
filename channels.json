@@ -6290,7 +6290,7 @@
       "signals": [
         {
           "type": "iframe",
-          "url": "https://regionales.saohgdassregions.com/playlist.php?id=20_&sig=8eb5fcffee6379618ff70ef0aa57af3368d6fff9033253c62c4441ec4c044845"
+          "url": "https://teleagrotv.com/"
         },
         {
           "type": "m3u8",
@@ -6315,10 +6315,6 @@
         {
           "type": "m3u8",
           "url": "http://148.222.230.144:8000/play/a036/index.m3u8"
-        },
-        {
-          "type": "iframe",
-          "url": "https://teleagrotv.com/"
         },
         {
           "type": "iframe",
